@@ -1,0 +1,8 @@
+# Secure Password Vault — Dependencies
+# Install with: pip install -r requirements.txt
+
+cryptography>=41.0.0   # Fernet AES encryption
+
+# All other features use Python's standard library:
+# tkinter, ttk, hashlib, secrets, json, os, uuid,
+# datetime, time, threading, webbrowser, base64, string

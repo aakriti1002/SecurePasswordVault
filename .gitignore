@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec.bak
+
+# PyInstaller output — share only dist/SecurePasswordVault.exe
+build/
+dist/
+
+# User vault data — NEVER commit these (contains encrypted passwords & key)
+data/vault.json
+data/master.json
+data/key.key
+data/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
